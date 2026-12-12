@@ -43,7 +43,7 @@ int main() {
 
     cout << "Enter version 2 - ";
     cin >> ver2;
-    int len2 = ver2.length(); // Fixed typo: was ver1.length()
+    int len2 = ver2.length();
 
     int i = 0;
     int j = 0;
@@ -52,13 +52,11 @@ int main() {
         int num1 = 0;
         int num2 = 0;
 
-        // Build the current integer segment for ver1 until '.' or end of string
         while (i < len1 && ver1[i] != '.') {
             num1 = num1 * 10 + (ver1[i] - '0');
             i++;
         }
 
-        // Build the current integer segment for ver2 until '.' or end of string
         while (j < len2 && ver2[j] != '.') {
             num2 = num2 * 10 + (ver2[j] - '0');
             j++;
@@ -73,7 +71,6 @@ int main() {
             return 0;
         }
 
-        // Skip past the '.' to start the next segment
         i++;
         j++;
     }
